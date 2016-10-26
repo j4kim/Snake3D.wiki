@@ -9,6 +9,7 @@ Pour diriger le serpent, le joueur a 6 possibilités : aller
 * à droite (touche D)
 * en arrière (touche W)
 * en avant (touche S)
+
 Ainsi, parmis les 6 touches, seulement 4 auront un effet (on ne peut pas aller à droite ou à gauche si on est déjà en en train d'aller à droite ou à gauche)
 
 # Maquette
