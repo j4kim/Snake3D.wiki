@@ -17,3 +17,5 @@ Ainsi, parmis les 6 touches, seulement 4 auront un effet (on ne peut pas aller �
 ![Première maquette Snake3D](http://i.imgur.com/aX1bgbL.png)
 
 Maquette avec l'idée d'un code couleur correspondant aux 6 directions possibles pour aider le joueur à se repérer et se déplacer.
+
+Ici, chaque élément du serpent est un cube de 1/6 du cube-monde, l'objectif est une sphère bleue
