@@ -18,4 +18,4 @@ Ainsi, parmis les 6 touches, seulement 4 auront un effet (on ne peut pas aller �
 
 Maquette avec l'idée d'un code couleur correspondant aux 6 directions possibles pour aider le joueur à se repérer et se déplacer.
 
-Ici, chaque élément du serpent est un cube de 1/6 du cube-monde, l'objectif est une sphère bleue
+Ici, chaque élément du serpent est un cube, l'objectif est une sphère bleue. Le "plateau" contient 6*6*6=216 cases
