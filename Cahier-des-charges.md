@@ -14,7 +14,7 @@ Le but du projet est d'implémenter un Snake en 3D qui offre une interaction ave
 
 ## Must-have
 
-La fonctionnalité de base est de pouvoir diriger le serpent à l'intérieur d'un cube d'une dimension à définir (par exemple 6*6*6 cases). Chaque élément du serpent est dans une case (le serpent n'est pas libre, il suit une grille).
+La fonctionnalité de base est de pouvoir diriger le serpent à l'intérieur d'un cube d'une dimension à définir (par exemple 6 * 6 * 6 cases). Chaque élément du serpent est dans une case (le serpent n'est pas libre, il suit une grille).
 Le jeu commence avec un serpent de 2 (ou 3) éléments.
 
 Un objectif apparaît sur l'une des cases du cube (hors des cases contenant un élément du serpent) déterminée aléatoirement. Lorsque le serpent touche un objectif, son corps s'allonge d'un élément et un autre objectif apparaît.
@@ -29,7 +29,7 @@ Le jeu se termine dans 3 cas :
 * Vue alternative du jeu (par exemple, depuis le dessus et/ou depuis la droite)
 * Semi-transparence des éléments du serpent
 * Animation du déplacement du serpent (pas d'à-coup)
-* Mega-bonus qui ajoutent des points sans aggrandir le serpent, mais qui disparaissent après quelques secondes
-* Estéthique agréable avec des des jeux de lumière
-* compter les points, et mettre à jour une base de données des meilleures scores
+* Mega-bonus qui ajoutent des points sans agrandir le serpent, mais qui disparaissent après quelques secondes
+* Estéthique agréable avec des jeux de lumière
+* Compteur de points, et mise à jour d'une base de données des meilleurs scores
 * Amazing-to-have : un mode deux-joueurs en ligne
