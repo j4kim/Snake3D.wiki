@@ -1,1 +1,1 @@
-Bienvenue sur le wiki du projet Snake3D
+Bienvenue sur le wiki du projet Snake3D, utilisez le menu de doite pour naviguer dans les pages.
